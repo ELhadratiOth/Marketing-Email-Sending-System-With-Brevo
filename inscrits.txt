@@ -1,0 +1,2 @@
+email,prenom,date_inscription
+othmandone@gmail.com,othman,2025-01-21
